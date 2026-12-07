@@ -167,7 +167,7 @@ body, header, footer, .hero { background: #fbf8f1; }
 
 /* ===== 新サイト（マルチページ版）追加スタイル：元style.cssへの追記分 ===== */
 .masthead nav a{white-space:nowrap}
-.article-body{max-width:760px}
+.article-body{max-width:760px;margin:0 auto}
 .article-body h2{margin-top:2em}
 .article-body table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95em}
 .article-body th,.article-body td{border:1px solid #d8d2c4;padding:.5em .7em;text-align:left}
@@ -216,7 +216,7 @@ body, header, footer, .hero { background: #fbf8f1; }
 .article-figure img{width:100%;height:auto;max-height:420px;object-fit:cover;display:block;background:#e3d9d1}
 .article-cta{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:20px 0 6px;margin-top:36px}
 .article-cta .actions{margin-top:0}
-.reading .article-body{font-family:var(--serif);font-size:clamp(16px,1.6vw,18px);line-height:2.05;max-width:46em}
+.reading .article-body{font-family:var(--serif);font-size:clamp(16px,1.6vw,18px);line-height:2.05;max-width:46em;margin:0 auto}
 .reading .article-body p{margin:0 0 1.5em}
 .reading .article-body p:first-child::first-letter{font-size:2.8em;line-height:1.05;float:left;padding:8px 12px 0 0;color:var(--accent);font-weight:700}
 .reading .article-body h4{font-family:var(--serif);font-size:1.08em;font-weight:700;letter-spacing:.03em;margin:2.2em 0 .9em}
