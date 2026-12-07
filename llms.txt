@@ -9,6 +9,7 @@
 - 連絡先: info@reiclam.com
 - 運営者情報: https://ai-soumubu.com/about/
 - プライバシーポリシー: https://ai-soumubu.com/privacy/
+- 更新記録（回転ごとの仮説・やったこと・結果を全件公開）: https://ai-soumubu.com/changelog/
 
 ## 無料ツール
 
