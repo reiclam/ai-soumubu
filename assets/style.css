@@ -273,4 +273,4 @@ body, header, footer, .hero { background: #fbf8f1; }
 /* 2026-11-29 mobile nav overflow fix: allow masthead nav to wrap on narrow screens */
 @media(max-width:720px){.masthead nav{flex-wrap:wrap;row-gap:4px}}
 
-.scene-s1{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:0 0 18px}.scene-line{font-size:clamp(17px,2.2vw,22px);margin:0}.scene-answer{font-weight:700;margin:8px 0 4px}.scene-src{font-size:13px;color:var(--muted);margin:0}
+.scene-s1{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:0 0 18px}.scene-line{font-size:clamp(17px,2.2vw,22px);margin:0}.scene-answer{font-weight:700;margin:8px 0 4px}.scene-src{font-size:13px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.75);margin:0}.scene-src a{color:#fff;text-decoration:underline}
