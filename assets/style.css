@@ -288,3 +288,4 @@ body, header, footer, .hero { background: #fbf8f1; }
 .article-figure.compact img{max-height:200px}
 @media (max-width:640px){.article-figure.compact img{max-height:150px}}
 .month-card.next { border: 2px dashed var(--ink); }
+.article-body table.num td{overflow-wrap:normal;white-space:nowrap}
