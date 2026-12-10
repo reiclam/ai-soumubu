@@ -100,3 +100,20 @@
 - 2026-12-08 R-066: points記事に利用ポイント別の計上額早見表（仮定明記）、/changelog/にR-066追記。バックアップ backup-20261208-r066/。
 - 2026-12-08 R-067: 表の数字セルが390pxで途中折り返しされる不具合を修正（table.num、gift・points）。/changelog/にR-067追記。バックアップ backup-20261208-r067/。
 - 2026-12-08 R-068: 表18ページの数字途中折り返しを全数測定（7件→0件、hako-su-keisanのみ、table.num/num2）。/changelog/にR-068追記。バックアップ backup-20261208-r068/。
+
+- 2026-12-08 R-069：articles/ringi に仮定明記の固定計算例（表＋理由文3文）を追加。changelog にR-069追記。
+
+- 2026-12-08 R-071：articles/oseibo の金額例を「仮定」明記に直し、ランク別総額の固定計算例（表）を追加。changelog にR-071追記。バックアップ backup-20261208-r071/。
+- 2026-12-08 R-071（追記）：oseibo の既存予算表の金額折り返し4か所を nowrap で修正。
+
+- 2026-12-08 R-072：articles/bonenkai（金額セル5か所＋備考1か所）と articles/ringi-hikaku（1か所）の金額折り返しを nowrap で修正。bonenkai は1列目の最小幅も追加。changelog にR-072追記。バックアップ backup-20261208-r072/。
+- 2026-12-08 R-074：articles/shinnyushain-ukeire に仮定明記の総額固定計算例（入社5人・17,400円）を追加。changelog にR-074追記。バックアップ backup-20261208-r074/。
+- 2026-12-09 R-081：assets/v16-catalog.js の danballone/s-60-l20 のアフィリエイトID（f欠落）を原本 catalog.js の値へ是正。45行中44行は原本一致を確認。changelog にR-081追記。バックアップ backup-20261209-r081/。
+
+## 2026-12-09 R-087
+- articles/bichiku/index.html：末尾CTAに「防災用品を比べる（購買相談）」を追加（tools/catalog/?utm_campaign=bichiku-catalog#category=防災用品）。/changelog/ にR-087追記。バックアップ backup-20261209-r087。
+- 2026-12-09: 定例記事追加（下書きキュー、未デプロイ）。新記事「年賀状が宛先不明で返ってきたら、総務はどうする？宛名と転居の直し方」（/articles/nengajo-henkyoku-taiou/）を作成。既存21記事と重複しないテーマ（返送された年賀状の処理・宛名リストの直し方、1月の季節テーマを12月に先行準備。年賀状の段取り・年賀状じまいとは別テーマ）で、手順・考え方・文例中心の記事とし、価格・商品スペック・法令の捏造なし（郵便の取り扱い・転送条件は断定せず郵便局・相手先への確認を明記）。既存記事のHTML構造・CSS・JSON-LD（Article＋BreadcrumbList）・GA4タグ（G-H20FVE9XLB／assets/analytics.js）を踏襲し、本文中・末尾に購買相談へのUTM付きCTA（utm_campaign=nengajo-henkyoku-taiou）を設置。記事ハブ（articles/index.html）、トップ「新着・更新」（2026-12-09）、sitemap.xml、llms.txt へ追加。作業前バックアップを backup-20261209/ に保存（diffで同一性確認済み）。デプロイ用ZIPを再作成。デプロイはしない（週2回公開ジョブが実施）。
+- 2026-12-10: 定例記事追加（下書きキュー、未デプロイ）。新記事「新年会の景品は何個用意する？人数からの数え方と予算の割り振り」（/articles/shinnenkai-keihin/）を作成。既存22記事と重複しないテーマ（新年会の景品の個数と予算の割り振り、1月の季節テーマを12月に先行準備。忘年会の段取り記事とは別テーマ）で、手順・考え方中心の記事とし、価格・商品スペック・法令の捏造なし（景品の相場や金額は断定せず、当選の割合からの逆算と総予算の割り振り・検算の手順として整理。送料・納期・賞味期限は商品ページでの確認を明記）。既存記事のHTML構造・CSS・JSON-LD（Article＋BreadcrumbList）・GA4タグ（G-H20FVE9XLB／assets/analytics.js）を踏襲し、本文中・末尾に購買相談へのUTM付きCTA（utm_campaign=shinnenkai-keihin）を設置。記事ハブ（articles/index.html）、トップ「新着・更新」（2026-12-10）、sitemap.xml、llms.txt へ追加。作業前バックアップを backup-20261210/ に保存（diffで同一性確認済み）。デプロイ用ZIPを再作成。デプロイはしない（週2回公開ジョブが実施）。
+
+## 2026-12-11 R-106
+- /changelog/ に R-105・R-106 を追記（トップのボタン変更案は下書きのみ・未公開。draft-r105/ 参照）。
