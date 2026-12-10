@@ -295,3 +295,6 @@ body, header, footer, .hero { background: #fbf8f1; }
 
 /* R-102: 見出しの語中折返し防止（日本語の文節単位で折り返し・行長を均等化） */
 h1,h2{word-break:auto-phrase;text-wrap:balance}
+
+/* R-103: 見出しと答え枠が接する不具合（tools/ringi・catalog）の余白 */
+h1+.scene-s1{margin-top:20px}
