@@ -167,7 +167,7 @@ body, header, footer, .hero { background: #fbf8f1; }
 
 /* ===== 新サイト（マルチページ版）追加スタイル：元style.cssへの追記分 ===== */
 .masthead nav a{white-space:nowrap}
-.article-body{max-width:760px;margin:0 auto}
+.article-body{max-width:760px;margin:0 auto;min-width:0;width:100%}
 .article-body h2{margin-top:2em}
 .article-body table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.95em}
 .article-body th,.article-body td{border:1px solid #d8d2c4;padding:.5em .7em;text-align:left}
