@@ -219,6 +219,7 @@ body, header, footer, .hero { background: #fbf8f1; }
 .reading .article-body{font-family:var(--serif);font-size:clamp(16px,1.6vw,18px);line-height:2.05;max-width:46em;margin:0 auto}
 .reading .article-body p{margin:0 0 1.5em}
 .reading .article-body p:first-child::first-letter{font-size:2.8em;line-height:1.05;float:left;padding:8px 12px 0 0;color:var(--accent);font-weight:700}
+.reading .article-body .tool-cta p:first-child::first-letter{font-size:inherit;line-height:inherit;float:none;padding:0;color:inherit;font-weight:inherit}
 .reading .article-body h4{font-family:var(--serif);font-size:1.08em;font-weight:700;letter-spacing:.03em;margin:2.2em 0 .9em}
 .reading .article-body p.step{font-weight:700;margin-bottom:.35em}
 .reading .article-body ol{margin:0 0 1.5em;padding:0;list-style:none}
