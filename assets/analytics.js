@@ -121,3 +121,25 @@ window.__toolTiming = (function () {
     });
   });
 })();
+
+(function () {
+  'use strict';
+
+  // 入口別の到達を測る：data-cta を持つリンクのクリックを送る（個人情報・入力内容は含めない）
+  document.addEventListener('click', function (event) {
+    if (typeof gtag !== 'function') {
+      return;
+    }
+    var target = event.target;
+    var link = target && typeof target.closest === 'function'
+      ? target.closest('a[data-cta]')
+      : null;
+    if (!link) {
+      return;
+    }
+    gtag('event', 'cta_click', {
+      cta_id: link.getAttribute('data-cta'),
+      page_path: location.pathname
+    });
+  });
+})();
