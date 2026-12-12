@@ -299,3 +299,6 @@ h1,h2{word-break:auto-phrase;text-wrap:balance}
 
 /* R-103: 見出しと答え枠が接する不具合（tools/ringi・catalog）の余白 */
 h1+.scene-s1{margin-top:20px}
+
+/* design-rotation 2026-12-12 R8: absolute rule - no rounded corners on frames/cards/inputs */
+.mark, .steps, .budget-warning { border-radius: 0 !important; }
