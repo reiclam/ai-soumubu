@@ -302,3 +302,5 @@ h1+.scene-s1{margin-top:20px}
 
 /* design-rotation 2026-12-12 R8: absolute rule - no rounded corners on frames/cards/inputs */
 .mark, .steps, .budget-warning { border-radius: 0 !important; }
+
+.reading .article-body p.no-dropcap:first-child::first-letter{font-size:inherit;line-height:inherit;float:none;padding:0;color:inherit;font-weight:inherit}

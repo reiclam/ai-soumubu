@@ -163,3 +163,8 @@
 ## 2026-12-13 R-182
 - 記事3本を公開：bichiku-yosan-yusen（備蓄の優先順位）／nengajo-dashiwasure-kanchu（寒中見舞い）／shinnenkai-shusseki-tokusoku（出欠催促。「ではなく」2か所と1文を直接表現に修正、再監査合格）。ハブ・トップ・sitemap・llms追加。
 - style.css：new/ から欠落していた角丸なし指定（R8）を復元。公開版 /changelog/ に R-181・R-182 を追記。バックアップ backup-20261213-r182。
+
+## 2026-12-13 R-184
+- 記事1本を公開：bichiku-kanjo-kamoku（備蓄品の勘定科目。国税庁 質疑応答事例「非常用食料品の取扱い」で原文確認、確認日2026-12-13。水・毛布等は未確認と明記）。独立監査（別エージェント）9項目合格。ハブ・トップ・sitemap・llms追加。公開版 /changelog/ に R-183・R-184 追記。バックアップ backup-20261213-r184。
+- 記事1本を公開：invoice-ryoshusho-atena（領収書の宛名・インボイス。国税庁「インボイス制度について」で原文確認、確認日2026-12-13。経過措置の割合は未確認と明記）。バックアップ backup-20261213-r185。
+- 公開版 /changelog/ に R-185 追記。assets/style.css 末尾に no-dropcap 1行追加（この記事のみ使用）。IndexNow で bichiku-kanjo-kamoku・トップ・ハブを通知（200）。独立監査4回目で9項目合格。
