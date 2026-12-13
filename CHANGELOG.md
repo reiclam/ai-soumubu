@@ -156,3 +156,10 @@
 
 ## 2026-12-12 R-178
 - 公開版 /changelog/ にR-178を追記。サイト本体は無変更。バックアップ backup-20261212-r178/
+- 2026-12-12: R-180 記事 /articles/bichiku-kaowanakute-ii/（備蓄を買わなくていい条件）を公開。東京都ハンドブックで裏取り、独立監査（別エージェント）2回目で合格。記事ハブ・トップ新着・sitemap・llms.txt追加。
+- 2026-12-12: 定例記事追加（下書きキュー、未デプロイ）。新記事「年賀状を出し忘れた取引先に気づいたら、どうする？寒中見舞いの出し方と文例」（/articles/nengajo-dashiwasure-kanchu/）を作成。既存25記事と重複しないテーマ（年賀状の出し忘れへの対応・寒中見舞いへの切り替え、12月〜年始の季節テーマ。年賀状の段取り・年賀状じまい・宛先不明の返戻対応とは別テーマ）で、手順・考え方・文例中心の記事とし、価格・商品スペック・法令の捏造なし（寒中見舞いへの切り替え時期は断定せず、地域・自社の慣習の確認を明記。文例は自社情報への置き換えを明記）。既存記事のHTML構造・CSS・JSON-LD（Article＋BreadcrumbList）・GA4タグ（G-H20FVE9XLB／assets/analytics.js）を踏襲し、本文中・末尾に購買相談へのUTM付きCTA（utm_campaign=nengajo-dashiwasure-kanchu）を設置。記事ハブ（articles/index.html）、トップ「新着・更新」（2026-12-12）、sitemap.xml、llms.txt へ追加。作業前バックアップを backup-20261212/ に保存（diffで同一性確認済み）。デプロイ用ZIPを再作成。デプロイはしない（週2回公開ジョブが実施）。
+- 2026-12-13: 定例記事追加（下書きキュー、未デプロイ）。新記事「新年会の出欠返事が来ないとき、どう催促する？締切の決め方と文例」（/articles/shinnenkai-shusseki-tokusoku/）を作成。既存26記事と重複しないテーマ（新年会の出欠返事の催促・1月の季節テーマを12月に先行準備。新年会の景品・忘年会の段取りとは別テーマ）で、手順・考え方・文例中心の記事とし、価格・商品スペック・法令の捏造なし（会場・料理の人数確定の期限や増減の扱いは断定せず、先方への確認を明記。文例の日付・時刻・場所は自社情報への置き換えを明記）。既存記事のHTML構造・CSS・JSON-LD（Article＋BreadcrumbList）・GA4タグ（G-H20FVE9XLB／assets/analytics.js）を踏襲し、本文中・末尾に購買相談へのUTM付きCTA（utm_campaign=shinnenkai-shusseki-tokusoku）を設置。記事ハブ（articles/index.html）、トップ「新着・更新」（2026-12-13）、sitemap.xml、llms.txt へ追加。作業前バックアップを backup-20261213/ に保存（diffで同一性確認済み）。デプロイ用ZIPを再作成。デプロイはしない（週2回公開ジョブが実施）。
+
+## 2026-12-13 R-182
+- 記事3本を公開：bichiku-yosan-yusen（備蓄の優先順位）／nengajo-dashiwasure-kanchu（寒中見舞い）／shinnenkai-shusseki-tokusoku（出欠催促。「ではなく」2か所と1文を直接表現に修正、再監査合格）。ハブ・トップ・sitemap・llms追加。
+- style.css：new/ から欠落していた角丸なし指定（R8）を復元。公開版 /changelog/ に R-181・R-182 を追記。バックアップ backup-20261213-r182。
