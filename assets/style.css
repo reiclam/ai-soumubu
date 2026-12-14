@@ -304,3 +304,8 @@ h1+.scene-s1{margin-top:20px}
 .mark, .steps, .budget-warning { border-radius: 0 !important; }
 
 .reading .article-body p.no-dropcap:first-child::first-letter{font-size:inherit;line-height:inherit;float:none;padding:0;color:inherit;font-weight:inherit}
+
+/* 2026-12-15 デザインリニューアル（重要な18サイト No.8）：ヒーローを絵画調のニューヨーク動画から、明るい実務の場面写真（写真調）へ差し替え。動画要素は残置し非表示＝差し戻し可能。 */
+.cinematic { background: #302821 url(hero-photo.webp) center/cover no-repeat; }
+.hero-film { display: none; }
+.cinematic::after { background: linear-gradient(90deg,rgba(27,20,16,.90),rgba(27,20,16,.72) 42%,rgba(27,20,16,.08) 82%); }
