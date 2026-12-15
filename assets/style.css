@@ -309,3 +309,16 @@ h1+.scene-s1{margin-top:20px}
 .cinematic { background: #302821 url(hero-photo.webp) center/cover no-repeat; }
 .hero-film { display: none; }
 .cinematic::after { background: linear-gradient(90deg,rgba(27,20,16,.90),rgba(27,20,16,.72) 42%,rgba(27,20,16,.08) 82%); }
+
+/* 2026-12-16 ヒーロー差し替え：暗い動画ヒーローを廃し、白ベースで備蓄棚の点検写真を主役にする */
+.hero-new { background: #fff; color: var(--ink); padding: clamp(28px,5vw,64px) 0; border-bottom: 1px solid var(--line); }
+.hero-new-grid { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(24px,4vw,56px); align-items: center; }
+.hero-new .kicker { color: var(--accent); }
+.hero-new .intro, .hero-new .hero-note { color: var(--muted); }
+.hero-photo { margin: 0; min-width: 0; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.hero-photo figcaption { font-size: 13px; color: var(--muted); padding: 8px 0; border-bottom: 1px solid var(--line); }
+.scene-light { background: #f7f2e7; color: var(--ink); }
+.scene-light .scene-src { color: var(--muted); text-shadow: none; }
+.scene-light .scene-src a { color: var(--ink); }
+@media(max-width:760px) { .hero-new-grid { grid-template-columns: 1fr; } }
