@@ -312,7 +312,7 @@ h1+.scene-s1{margin-top:20px}
 
 /* 2026-12-16 ヒーロー差し替え：暗い動画ヒーローを廃し、白ベースで備蓄棚の点検写真を主役にする */
 .hero-new { background: #fff; color: var(--ink); padding: clamp(28px,5vw,64px) 0; border-bottom: 1px solid var(--line); }
-.hero-new-grid { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(24px,4vw,56px); align-items: center; }
+.hero-new-grid { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(24px,4vw,56px); align-items: start; }
 .hero-new .kicker { color: var(--accent); }
 .hero-new .intro, .hero-new .hero-note { color: var(--muted); }
 .hero-photo { margin: 0; min-width: 0; }
