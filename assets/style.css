@@ -322,3 +322,4 @@ h1+.scene-s1{margin-top:20px}
 .scene-light .scene-src { color: var(--muted); text-shadow: none; }
 .scene-light .scene-src a { color: var(--ink); }
 @media(max-width:760px) { .hero-new-grid { grid-template-columns: 1fr; } }
+.article-body h1+h2{margin-top:.8em}
