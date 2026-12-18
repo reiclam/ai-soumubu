@@ -321,5 +321,5 @@ h1+.scene-s1{margin-top:20px}
 .scene-light { background: #f7f2e7; color: var(--ink); }
 .scene-light .scene-src { color: var(--muted); text-shadow: none; }
 .scene-light .scene-src a { color: var(--ink); }
-@media(max-width:760px) { .hero-new-grid { grid-template-columns: 1fr; } }
+@media(max-width:760px) { .hero-new-grid { grid-template-columns: 1fr; } .hero-photo { order: -1; } .hero-photo img { height: 230px; } .hero-photo figcaption { display: none; } }
 .article-body h1+h2{margin-top:.8em}
